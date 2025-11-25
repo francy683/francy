@@ -1,0 +1,15 @@
+C:\Users\Estudiante\Documents\francy\parcial1\obj\Debug\net9.0\parcial1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Estudiante\Documents\francy\parcial1\obj\Debug\net9.0\parcial1.AssemblyInfoInputs.cache
+C:\Users\Estudiante\Documents\francy\parcial1\obj\Debug\net9.0\parcial1.AssemblyInfo.cs
+C:\Users\Estudiante\Documents\francy\parcial1\obj\Debug\net9.0\parcial1.csproj.CoreCompileInputs.cache
+C:\Users\Estudiante\Documents\francy\parcial1\obj\Debug\net9.0\parcial1.sourcelink.json
+C:\Users\Estudiante\Documents\francy\parcial1\bin\Debug\net9.0\parcial1.exe
+C:\Users\Estudiante\Documents\francy\parcial1\bin\Debug\net9.0\parcial1.deps.json
+C:\Users\Estudiante\Documents\francy\parcial1\bin\Debug\net9.0\parcial1.runtimeconfig.json
+C:\Users\Estudiante\Documents\francy\parcial1\bin\Debug\net9.0\parcial1.dll
+C:\Users\Estudiante\Documents\francy\parcial1\bin\Debug\net9.0\parcial1.pdb
+C:\Users\Estudiante\Documents\francy\parcial1\obj\Debug\net9.0\parcial1.dll
+C:\Users\Estudiante\Documents\francy\parcial1\obj\Debug\net9.0\refint\parcial1.dll
+C:\Users\Estudiante\Documents\francy\parcial1\obj\Debug\net9.0\parcial1.pdb
+C:\Users\Estudiante\Documents\francy\parcial1\obj\Debug\net9.0\parcial1.genruntimeconfig.cache
+C:\Users\Estudiante\Documents\francy\parcial1\obj\Debug\net9.0\ref\parcial1.dll
